@@ -1,4 +1,4 @@
-### Abandon Mentality: 
+# Abandon Mentality: 
 
 ## Slide Distritbution:
 ### Scott: 1-5
