@@ -13,7 +13,8 @@
 ***
 
 # Puzzle 5 & 6 : Denise
-## 5:
+## 5: Grid puzzle with set size, random number generator(every time they enter room, different puzzle),2-4 state selection.  theme can be dynamic or fixed to this game.  What is a good time for solving each puzzle? Will determine
+complexity.
 
 ## 6:
 
