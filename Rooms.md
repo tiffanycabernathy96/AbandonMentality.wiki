@@ -11,11 +11,16 @@ etc.
 
 ***
 
-## Room 1: ???
+## Room 1: Theatre (Projector Room)
 ### Puzzles within Room:
 * 
 ### Interactive Objects within Room:
-* 
+* Projector
+
+* Video on projector of solution
+
+
+*
 
 ***
 
