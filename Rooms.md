@@ -32,7 +32,7 @@ etc.
 
 ***
 
-## Room 3: ???
+## Room 3: Security Office 
 ### Puzzles within Room:
 * 
 ### Interactive Objects within Room:
