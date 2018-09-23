@@ -6,7 +6,7 @@
 ***
 
 # Puzzle 3 & 4 : Kyle
-## 3: 
+## 3: ![untitled document](https://user-images.githubusercontent.com/22206610/45931070-4addf700-bf36-11e8-9171-ef7ea71e3db4.jpg)
 
 ## 4:
 
