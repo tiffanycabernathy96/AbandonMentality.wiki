@@ -27,7 +27,7 @@
 
 # Puzzle 9 & 10 : Tiffany
 ## 9: 
-Hex Code decipher in order to find digits to unlock the security room door. Decimal values between 16-99 will be given as hex values and need to be changed into decimal values. For every number take the ones digit as the code. Pieces that will be needed: Paper containing the encoded digits, sheet with Hex codes. Will end up with 4-5 digits that when entered correctly open the door. 
+Hex Code decipher in order to find digits to unlock the security room door. Decimal values between 16-60 will be given as hex values and need to be changed into decimal values. For every number take the ones digit as the code. Pieces that will be needed: Paper containing the encoded digits, sheet with Hex codes. Will end up with 4-5 digits that when entered correctly open the door. 
 
 ## 10:
 Final puzzle is finding the password to a computer in the security room in order to activate the emergency unlock of the main entrance. The password will be composed of the deranged patients name and the number of years he was locked in the Asylum so Name_#Years i.e. if his name is Casper and he has been locked up for 20 years Casper_20Years
