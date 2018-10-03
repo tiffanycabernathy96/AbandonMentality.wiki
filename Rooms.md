@@ -18,6 +18,7 @@ E - F# C# G# D#
 G - F#
 
 B-key opens Denise's room.
+
 The numeral V will be marked above the door to the room, corresponding to the number of sharps for B-note.
 
 ### Interactive Objects within Room:
