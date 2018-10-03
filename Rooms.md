@@ -11,13 +11,18 @@ etc.
 
 ***
 
-## Room 1: Theatre (Projector Room)
+## Room 1: Day Room (Projector Room)
 ### Puzzles within Room:
-* 
-### Interactive Objects within Room:
-* Projector
+* Puzzle 1:  solve the pattern on the Project Screen
+* Puzzle 2:  version of towers of Hanoi or book solve with a script.  still deciding.  If a book solve, need to find that prefab.  Or if Cooper can show me how he is using a letter to prompt the user, that would work also.
 
-* Video on projector of solution
+### Interactive Objects within Room:
+* Projector-click on the projector and  movie is running on projector screen.  Try to run a clip of an old startup from a movie with countdown.  something like this.  This says it is free to use? https://youtu.be/u7gf6_85-jQ?t=11
+When video complete, start the puzzle. 
+
+* Projector screen will become background for the puzzle to be solved.  Each "tile" will have four possible colors, states or patterns.  Need to find something appropriate for the asylum schema.  When the puzzle is solved, we need to decide do we present a key, is the next puzzle enabled.  
+
+
 
 
 *
