@@ -4,15 +4,23 @@
 ## 2:  Within the safe are 4 keys that correspond and a note, the keys unlock each of the 4 puzzle rooms.  The keys are marked G, D, A and E.  The note says "pLaY mE a SoNG" and above each puzzle room the numbers I, II, III, and IV are marked accordingly.  These numbers correspond to the number of sharps for G, D, A, and E respectively.  Their is a paper in the starting inventory, on this paper is written:
 
 ##A  F# C# G#
+
 ##B  F# C# G# D# A#
+
 ##C  None#
+
 ##D  F# C#
+
 ##E  F# C# G# D#
+
 ##G  F#
 
 ##G-key opens room I.
+
 ##D-key opens room II.
+
 ##A-key opens room III.
+
 ##E-key opens room IV.
 
 ***
