@@ -1,7 +1,9 @@
 # Puzzle 1 & 2 : Scott
-## 1:  A wall-safe within the pillar at center of the room requiring a 4-digit code.  "I'm CracKiN Up" is written in graffiti above it.  This is the clue to find a large crack in one of the surrounding walls.  "SavE tHe dATe" is writing above it.  Within the crack is a a page from a calendar and a date is circled.  This date is the code for the safe in MMDD format.
+## 1:  
+A wall-safe within the pillar at center of the room requiring a 4-digit code.  "I'm CracKiN Up" is written in graffiti above it.  This is the clue to find a large crack in one of the surrounding walls.  "SavE tHe dATe" is writing above it.  Within the crack is a a page from a calendar and a date is circled.  This date is the code for the safe in MMDD format.
 
-## 2:  Within the safe are 4 keys that correspond and a note, the keys unlock each of the 4 puzzle rooms.  The keys are marked G, D, A and E.  The note says "pLaY mE a SoNG" and above each puzzle room the numbers I, II, III, and IV are marked accordingly.  These numbers correspond to the number of sharps for G, D, A, and E respectively.  Their is a paper in the starting inventory, on this paper is written:
+## 2:  
+Within the safe are 4 keys that correspond and a note, the keys unlock each of the 4 puzzle rooms.  The keys are marked G, D, A and E.  The note says "pLaY mE a SoNG" and above each puzzle room the numbers I, II, III, and IV are marked accordingly.  These numbers correspond to the number of sharps for G, D, A, and E respectively.  Their is a paper in the starting inventory, on this paper is written:
 
 A  F# C# G#
 
