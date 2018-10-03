@@ -44,7 +44,7 @@ Version of Towers of Hanoi
 
 # Puzzle 7 & 8 : Cooper
 ## 7:
-
+![](https://user-images.githubusercontent.com/42647443/46388262-1cc88780-c699-11e8-9f06-a9d307e7e33b.png)
 ## 8:
 
 ***
