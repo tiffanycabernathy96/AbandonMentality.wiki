@@ -1,8 +1,9 @@
 ## Main Room: Asylum Entrance - Scott (1st Floor)
 ### Puzzles within Room:
-* A wall-safe within the pillar at center of the room requiring a 4-digit code. "I'm CracKiN Up" is written in graffiti above it. This is the clue to find a large crack in one of the surrounding walls. "SavE tHe dATe" is writing above it. Within the crack is a a page from a calendar and a date is circled. This date is the code for the safe in MMDD format.
+* A wall-safe within the pillar at center of the room, or a safe sitting on the floor, requiring a 4-digit code. "I'm CracKiN Up" is written in graffiti above it. This is the clue to find a large crack in one of the surrounding walls. "SavE tHe dATe" is writing above it. Within the crack is a a page from a calendar and a date is circled. This date is the code for the safe in MMDD format.
+* Alternatively, calendar may be posted on a wall for the player to find.
 etc. 
-* Within the safe are 1 key for Denise's Room that correspond and a note. The keys are marked G, D, A and E. The note says "pLaY mE a SoNG" and above each puzzle room the numbers I, II, III, and IV are marked accordingly. These numbers correspond to the number of sharps for G, D, A, and E respectively. Their is a paper in the starting inventory, on this paper is written:
+* Within the safe will be 4 keys and only 1 key will open Denise's Room that correspond and a note. The keys will be marked G, D, A and E. The note says "pLAy ThE wRitTE nOtE." Their is a paper in the starting inventory, on this paper is written:
 
 A - F# C# G#
 
@@ -16,13 +17,9 @@ E - F# C# G# D#
 
 G - F#
 
-G-key opens room I.
+B-key opens Denise's room.
+The numeral V will be marked above the door to the room, corresponding to the number of sharps for B-note.
 
-D-key opens room II.
-
-A-key opens room III.
-
-E-key opens room IV.
 ### Interactive Objects within Room:
 * Exit Door: When Interacted with will give prompt "It is Mechanically Locked, There has got to be a way to Unlock it."
 * Doors to Unused Rooms: When Interacted with will give prompt "It seems to be Locked From the Other Side."
