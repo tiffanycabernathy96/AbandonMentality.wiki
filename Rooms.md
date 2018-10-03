@@ -17,9 +17,9 @@ E - F# C# G# D#
 
 G - F#
 
-B-key opens Denise's room.
+* B-key opens Denise's room.
 
-The numeral V will be marked above the door to the room, corresponding to the number of sharps for B-note.
+* The numeral V will be marked above the door to the room, corresponding to the number of sharps for B-note.
 
 ### Interactive Objects within Room:
 * Exit Door: When Interacted with will give prompt "It is Mechanically Locked, There has got to be a way to Unlock it."
