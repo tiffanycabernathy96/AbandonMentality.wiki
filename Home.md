@@ -1,4 +1,12 @@
 # Abandon Mentality: 
+
+## Kyle/Cooper
+### `Camera camera = GetComponent<Camera>();`
+### `navMeshAgent.Warp(camera.transform.position);`
+Try to add those ^^^ lines right below the line 
+`navMeshAgent = GetComponent<NavMeshAgent>();` inside the CharacterControllerMovement script. 
+### It should look like:
+![](http://livnadream.com/ImagesFor552/error.JPG)
 ## Safe Link / Turbo Squid Link
 https://www.turbosquid.com/3d-models/free-safe-3d-model/436776
 ## Github Branch Steps:
