@@ -6,8 +6,6 @@ Top toolbar go to Window -> Rendering -> Lighting Settings -> Button that says G
 ### Can't Move? 
 Top toolbar go to Window -> Ai -> Navigation. That will open up a panel most likely on the right. Look for a button that says Bake, Then press Bake. The floor will turn blue. 
 
-### It should look like:
-![](http://livnadream.com/ImagesFor552/error.JPG)
 ## Safe Link / Turbo Squid Link
 https://www.turbosquid.com/3d-models/free-safe-3d-model/436776
 ## Github Branch Steps:
