@@ -1,10 +1,11 @@
 # Abandon Mentality: 
 
-## Kyle/Cooper
-### `Camera camera = GetComponent<Camera>();`
-### `navMeshAgent.Warp(camera.transform.position);`
-Try to add those ^^^ lines right below the line 
-`navMeshAgent = GetComponent<NavMeshAgent>();` inside the CharacterControllerMovement script. 
+### Generate Lighting 
+Top toolbar go to Window -> Rendering -> Lighting Settings -> Button that says Generate Lighting, Press that. If it wont let you press it make sure your not playing. It takes FOREVER. 
+
+### Can't Move? 
+Top toolbar go to Window -> Ai -> Navigation. That will open up a panel most likely on the right. Look for a button that says Bake, Then press Bake. The floor will turn blue. 
+
 ### It should look like:
 ![](http://livnadream.com/ImagesFor552/error.JPG)
 ## Safe Link / Turbo Squid Link
