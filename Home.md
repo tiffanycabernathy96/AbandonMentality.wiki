@@ -1,5 +1,9 @@
 # Abandon Mentality: 
 
+### Link to Download Exe:
+http://livnadream.com/Dec72.zip
+
+
 ### Scene Dark?
 Top toolbar go to Window -> Rendering -> Lighting Settings -> Button that says Generate Lighting, Press that. If it wont let you press it make sure your not playing. It takes FOREVER. 
 
